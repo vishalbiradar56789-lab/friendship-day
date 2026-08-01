@@ -1,0 +1,2757 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For My Bestie ❤️</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #05020d;
+    color: white;
+    overflow-x: hidden;
+}
+
+
+/* =====================================================
+   DREAMY BACKGROUND
+===================================================== */
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: -20%;
+    z-index: -5;
+
+    background:
+        radial-gradient(
+            circle at 20% 30%,
+            rgba(150, 60, 255, .25),
+            transparent 30%
+        ),
+
+        radial-gradient(
+            circle at 80% 20%,
+            rgba(50, 120, 255, .22),
+            transparent 30%
+        ),
+
+        radial-gradient(
+            circle at 50% 80%,
+            rgba(255, 40, 160, .20),
+            transparent 35%
+        );
+
+    animation: aurora 10s ease-in-out infinite alternate;
+}
+
+@keyframes aurora {
+
+    0% {
+        transform: scale(1) rotate(0deg);
+    }
+
+    50% {
+        transform: scale(1.1) rotate(3deg);
+    }
+
+    100% {
+        transform: scale(1.2) rotate(-3deg);
+    }
+
+}
+
+
+/* =====================================================
+   STARS
+===================================================== */
+
+.stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: -3;
+}
+
+.star {
+    position: absolute;
+
+    width: 2px;
+    height: 2px;
+
+    border-radius: 50%;
+
+    background: white;
+
+    animation: twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle {
+
+    from {
+        opacity: .2;
+        transform: scale(.5);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1.5);
+    }
+
+}
+
+
+/* =====================================================
+   SHOOTING STARS
+===================================================== */
+
+.shooting-star {
+
+    position: fixed;
+
+    width: 120px;
+    height: 2px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            white
+        );
+
+    transform: rotate(-35deg);
+
+    pointer-events: none;
+
+    z-index: 5;
+
+    animation:
+        shoot 1.5s linear forwards;
+}
+
+@keyframes shoot {
+
+    from {
+
+        opacity: 1;
+
+        transform:
+            translate(0, 0)
+            rotate(-35deg);
+
+    }
+
+    to {
+
+        opacity: 0;
+
+        transform:
+            translate(-500px, 500px)
+            rotate(-35deg);
+
+    }
+
+}
+
+
+/* =====================================================
+   GENERAL
+===================================================== */
+
+section {
+
+    min-height: 100vh;
+
+    padding: 80px 20px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+}
+
+.container {
+
+    width: 100%;
+
+    max-width: 1000px;
+
+    margin: auto;
+}
+
+.hidden {
+    display: none !important;
+}
+
+h1 {
+
+    font-size:
+        clamp(2.4rem, 8vw, 5.5rem);
+
+    line-height: 1.05;
+}
+
+h2 {
+
+    font-size:
+        clamp(2rem, 6vw, 4rem);
+
+    margin-bottom: 25px;
+}
+
+p {
+    line-height: 1.8;
+}
+
+
+/* =====================================================
+   BUTTON
+===================================================== */
+
+button {
+
+    border: none;
+
+    outline: none;
+
+    cursor: pointer;
+
+    color: white;
+
+    background:
+        linear-gradient(
+            135deg,
+            #8b35ff,
+            #ff3d9a
+        );
+
+    padding: 15px 28px;
+
+    border-radius: 50px;
+
+    font-size: 1rem;
+
+    font-weight: bold;
+
+    margin-top: 30px;
+
+    box-shadow:
+        0 0 25px
+        rgba(200, 70, 255, .35);
+
+    transition: .3s;
+}
+
+button:hover {
+
+    transform:
+        translateY(-4px)
+        scale(1.04);
+
+    box-shadow:
+        0 0 40px
+        rgba(255, 70, 190, .7);
+}
+
+button:active {
+
+    transform:
+        scale(.94);
+}
+
+
+/* =====================================================
+   INTRO
+===================================================== */
+
+#intro {
+    flex-direction: column;
+}
+
+.small-text {
+
+    color: #c9b8ff;
+
+    font-size: 1.1rem;
+
+    margin-bottom: 20px;
+}
+
+.intro-title {
+
+    background:
+        linear-gradient(
+            90deg,
+            #fff,
+            #ff8bd4,
+            #a875ff
+        );
+
+    -webkit-background-clip: text;
+
+    color: transparent;
+
+    animation:
+        titleGlow 3s infinite alternate;
+}
+
+@keyframes titleGlow {
+
+    from {
+
+        filter:
+            drop-shadow(
+                0 0 5px
+                rgba(255, 100, 220, .2)
+            );
+
+    }
+
+    to {
+
+        filter:
+            drop-shadow(
+                0 0 25px
+                rgba(255, 100, 220, .6)
+            );
+
+    }
+
+}
+
+.subtitle {
+
+    max-width: 650px;
+
+    margin: 25px auto;
+
+    color: #d9d2e8;
+
+    font-size: 1.1rem;
+
+    min-height: 35px;
+}
+
+
+/* =====================================================
+   SCANNER
+===================================================== */
+
+.scanner-box {
+
+    width: min(90%, 500px);
+
+    margin: 40px auto;
+
+    padding: 35px 25px;
+
+    border:
+        1px solid
+        rgba(255,255,255,.15);
+
+    border-radius: 25px;
+
+    background:
+        rgba(255,255,255,.05);
+
+    backdrop-filter: blur(15px);
+
+    box-shadow:
+        0 0 50px
+        rgba(130,70,255,.2);
+}
+
+.scanning-line {
+
+    height: 3px;
+
+    width: 100%;
+
+    background: #ff55bd;
+
+    box-shadow:
+        0 0 20px #ff55bd;
+
+    animation:
+        scan 1.5s infinite;
+
+    margin: 25px 0;
+}
+
+@keyframes scan {
+
+    0% {
+        transform: translateY(-25px);
+    }
+
+    50% {
+        transform: translateY(25px);
+    }
+
+    100% {
+        transform: translateY(-25px);
+    }
+
+}
+
+.loading-text {
+
+    color: #d9caff;
+
+    min-height: 30px;
+}
+
+.level {
+
+    font-size:
+        clamp(1.8rem, 6vw, 3.5rem);
+
+    margin: 25px 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            #ff6bc5,
+            #b16cff,
+            #63a8ff
+        );
+
+    -webkit-background-clip: text;
+
+    color: transparent;
+
+    font-weight: 900;
+
+    animation:
+        levelPop .8s ease;
+}
+
+@keyframes levelPop {
+
+    0% {
+
+        transform: scale(.5);
+
+        opacity: 0;
+
+    }
+
+    100% {
+
+        transform: scale(1);
+
+        opacity: 1;
+
+    }
+
+}
+
+
+/* =====================================================
+   THOUGHTS
+===================================================== */
+
+.thought {
+
+    max-width: 850px;
+
+    margin: 30px auto;
+
+    padding: 30px;
+
+    border-radius: 25px;
+
+    background:
+        rgba(255,255,255,.055);
+
+    border:
+        1px solid
+        rgba(255,255,255,.1);
+
+    backdrop-filter: blur(15px);
+
+    font-size:
+        clamp(1rem, 3vw, 1.25rem);
+
+    color: #eee8ff;
+
+    opacity: 0;
+
+    transform:
+        translateY(30px);
+
+    transition: 1s;
+}
+
+.thought.show {
+
+    opacity: 1;
+
+    transform:
+        translateY(0);
+}
+
+
+/* =====================================================
+   FRIENDSHIP CARDS
+===================================================== */
+
+.cards {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 20px;
+
+    margin-top: 40px;
+}
+
+.card {
+
+    min-height: 220px;
+
+    padding: 30px 20px;
+
+    border-radius: 25px;
+
+    background:
+        rgba(255,255,255,.06);
+
+    border:
+        1px solid
+        rgba(255,255,255,.13);
+
+    backdrop-filter: blur(15px);
+
+    cursor: pointer;
+
+    transition: .4s;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+}
+
+.card:hover {
+
+    transform:
+        translateY(-8px)
+        rotateX(3deg);
+
+    box-shadow:
+        0 15px 40px
+        rgba(140,60,255,.3);
+}
+
+.card h3 {
+
+    font-size: 1.4rem;
+
+    margin-bottom: 15px;
+}
+
+.card p {
+
+    color: #d5cee4;
+
+    display: none;
+}
+
+.card.active p {
+
+    display: block;
+
+    animation:
+        reveal .5s ease;
+}
+
+@keyframes reveal {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(15px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+.card.active {
+
+    border-color: #e15dff;
+}
+
+
+/* =====================================================
+   MEMORY
+===================================================== */
+
+.memory-box {
+
+    margin-top: 40px;
+
+    padding: 30px;
+
+    border-radius: 30px;
+
+    background:
+        rgba(255,255,255,.05);
+
+    border:
+        1px solid
+        rgba(255,255,255,.12);
+
+    backdrop-filter: blur(15px);
+}
+
+.memory-box h3 {
+
+    font-size: 1.8rem;
+
+    margin-bottom: 10px;
+}
+
+.memory-box p {
+
+    color: #cfc7df;
+}
+
+.photo-placeholder {
+
+    margin: 25px auto;
+
+    width: min(90%,500px);
+
+    min-height: 200px;
+
+    border-radius: 20px;
+
+    border:
+        2px dashed
+        rgba(255,255,255,.25);
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    color: #aaa0bd;
+
+    overflow: hidden;
+}
+
+
+/* =====================================================
+   TIMELINE
+===================================================== */
+
+.timeline {
+
+    position: relative;
+
+    max-width: 750px;
+
+    margin: 50px auto;
+
+    text-align: left;
+}
+
+.timeline::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 20px;
+
+    top: 0;
+
+    bottom: 0;
+
+    width: 2px;
+
+    background:
+        linear-gradient(
+            #9d55ff,
+            #ff5ebd
+        );
+}
+
+.timeline-item {
+
+    position: relative;
+
+    margin: 35px 0;
+
+    padding-left: 60px;
+}
+
+.timeline-dot {
+
+    position: absolute;
+
+    left: 11px;
+
+    top: 5px;
+
+    width: 20px;
+
+    height: 20px;
+
+    border-radius: 50%;
+
+    background: #ff64c3;
+
+    box-shadow:
+        0 0 20px #ff64c3;
+
+    animation:
+        dotPulse 2s infinite;
+}
+
+@keyframes dotPulse {
+
+    50% {
+
+        box-shadow:
+            0 0 30px #ff64c3;
+
+    }
+
+}
+
+.timeline-item h3 {
+
+    margin-bottom: 8px;
+
+    color: #ffb5e3;
+}
+
+.timeline-item p {
+
+    color: #d6d0e1;
+}
+
+
+/* =====================================================
+   GIFT
+===================================================== */
+
+.gift-area {
+    position: relative;
+}
+
+.gift {
+
+    font-size: 7rem;
+
+    cursor: pointer;
+
+    display: inline-block;
+
+    animation:
+        giftFloat 2s infinite ease-in-out;
+
+    filter:
+        drop-shadow(
+            0 0 25px #ff5fca
+        );
+
+    transition: .3s;
+}
+
+.gift:hover {
+
+    transform:
+        scale(1.15);
+}
+
+@keyframes giftFloat {
+
+    0%,100% {
+
+        transform:
+            translateY(0)
+            rotate(-2deg);
+
+    }
+
+    50% {
+
+        transform:
+            translateY(-15px)
+            rotate(2deg);
+
+    }
+
+}
+
+
+/* =====================================================
+   FINAL MESSAGE
+===================================================== */
+
+.final-message {
+
+    max-width: 850px;
+
+    margin: auto;
+}
+
+.final-message p {
+
+    margin: 25px 0;
+
+    font-size: 1.1rem;
+
+    color: #ded7ec;
+}
+
+.highlight {
+
+    background:
+        linear-gradient(
+            90deg,
+            #ff72c8,
+            #b877ff,
+            #71b9ff
+        );
+
+    -webkit-background-clip: text;
+
+    color: transparent;
+}
+
+
+/* =====================================================
+   FLOATING HEARTS
+===================================================== */
+
+.heart {
+
+    position: fixed;
+
+    bottom: -30px;
+
+    pointer-events: none;
+
+    animation:
+        floatHeart 5s linear forwards;
+
+    z-index: 100;
+}
+
+@keyframes floatHeart {
+
+    0% {
+
+        opacity: 0;
+
+        transform:
+            translateY(0)
+            scale(.5)
+            rotate(0deg);
+
+    }
+
+    15% {
+
+        opacity: 1;
+
+    }
+
+    100% {
+
+        opacity: 0;
+
+        transform:
+            translateY(-110vh)
+            translateX(100px)
+            scale(1.4)
+            rotate(30deg);
+
+    }
+
+}
+
+
+/* =====================================================
+   CLICK SPARK
+===================================================== */
+
+.click-spark {
+
+    position: fixed;
+
+    pointer-events: none;
+
+    z-index: 999;
+
+    font-size: 18px;
+
+    animation:
+        spark .8s ease forwards;
+}
+
+@keyframes spark {
+
+    from {
+
+        opacity: 1;
+
+        transform:
+            scale(.5);
+
+    }
+
+    to {
+
+        opacity: 0;
+
+        transform:
+            translateY(-40px)
+            scale(1.5);
+
+    }
+
+}
+
+
+/* =====================================================
+   CONFETTI
+===================================================== */
+
+.confetti {
+
+    position: fixed;
+
+    top: -20px;
+
+    width: 8px;
+
+    height: 14px;
+
+    z-index: 500;
+
+    animation:
+        confettiFall 3s linear forwards;
+}
+
+@keyframes confettiFall {
+
+    to {
+
+        transform:
+            translateY(110vh)
+            rotate(720deg);
+
+        opacity: 0;
+
+    }
+
+}
+
+
+/* =====================================================
+   FIREWORKS
+===================================================== */
+
+.firework {
+
+    position: fixed;
+
+    width: 6px;
+
+    height: 6px;
+
+    border-radius: 50%;
+
+    pointer-events: none;
+
+    z-index: 600;
+
+    animation:
+        firework 1s ease-out forwards;
+}
+
+@keyframes firework {
+
+    0% {
+
+        transform:
+            translate(0,0)
+            scale(1);
+
+        opacity: 1;
+
+    }
+
+    100% {
+
+        transform:
+            translate(var(--x),var(--y))
+            scale(.1);
+
+        opacity: 0;
+
+    }
+
+}
+
+
+/* =====================================================
+   CELEBRATION
+===================================================== */
+
+#celebration {
+
+    min-height: 100vh;
+
+    position: fixed;
+
+    inset: 0;
+
+    background:
+        rgba(5,2,13,.96);
+
+    z-index: 1000;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 25px;
+}
+
+.celebration-content {
+
+    max-width: 700px;
+}
+
+.celebration-content h1 {
+
+    background:
+        linear-gradient(
+            90deg,
+            #ff71c6,
+            #a76cff,
+            #62b8ff
+        );
+
+    -webkit-background-clip: text;
+
+    color: transparent;
+
+    animation:
+        finalGlow 2s infinite alternate;
+}
+
+@keyframes finalGlow {
+
+    from {
+
+        filter:
+            drop-shadow(
+                0 0 5px
+                rgba(255,100,200,.3)
+            );
+
+    }
+
+    to {
+
+        filter:
+            drop-shadow(
+                0 0 30px
+                rgba(255,100,200,.8)
+            );
+
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media(max-width:650px) {
+
+    section {
+
+        padding:
+            60px 16px;
+
+    }
+
+    .cards {
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+    .card {
+
+        min-height:
+            180px;
+
+    }
+
+    button {
+
+        padding:
+            14px 22px;
+
+    }
+
+    .gift {
+
+        font-size:
+            5rem;
+
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- STARS -->
+
+<div
+    class="stars"
+    id="stars">
+</div>
+
+
+
+<!-- =====================================================
+     INTRO
+===================================================== -->
+
+<section id="intro">
+
+<div class="container">
+
+<div class="small-text">
+
+A tiny surprise for someone special 👀✨
+
+</div>
+
+
+<h1 class="intro-title">
+
+Hey Bestie… ❤️😘
+
+</h1>
+
+
+<p
+    class="subtitle"
+    id="introText">
+</p>
+
+
+<button
+    onclick="startSurprise()">
+
+START THE SURPRISE →
+
+</button>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     SCANNER
+===================================================== -->
+
+<section
+    id="scanner"
+    class="hidden">
+
+<div class="container">
+
+
+<h2>
+
+Friendship Scanner 🔍❤️
+
+</h2>
+
+
+<div class="scanner-box">
+
+
+<div class="scanning-line">
+</div>
+
+
+<p
+    class="loading-text"
+    id="scanText">
+
+Initializing...
+
+</p>
+
+
+<div id="levelResult">
+</div>
+
+
+</div>
+
+
+<button
+    id="continueScanner"
+    class="hidden"
+    onclick="showThoughts()">
+
+CONTINUE →
+
+</button>
+
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     THOUGHTS
+===================================================== -->
+
+<section
+    id="thoughts"
+    class="hidden">
+
+<div class="container">
+
+
+<h2>
+
+Something I Want You To Know ❤️🫂
+
+</h2>
+
+
+<div class="thought">
+
+“A best friend isn't someone who is there only when
+everything is perfect. A best friend is someone who stays,
+understands, listens and makes ordinary days feel special.” ❤️
+
+</div>
+
+
+<div class="thought">
+
+“Some friendships don't need perfect words. Sometimes a
+random conversation, a stupid joke, or simply knowing that
+someone is there is enough.” 🫂✨
+
+</div>
+
+
+<div class="thought">
+
+“Life changes. People grow. Days get busy. But the memories
+we create with the right people stay special.” 💖
+
+</div>
+
+
+<div class="thought">
+
+“And honestly… I'm really glad that somewhere along the way,
+I found a friend like you. ❤️😘”
+
+</div>
+
+
+<button
+    onclick="showCards()">
+
+SHOW OUR MEMORIES →
+
+</button>
+
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FRIENDSHIP CARDS
+===================================================== -->
+
+<section
+    id="cardsSection"
+    class="hidden">
+
+<div class="container">
+
+
+<h2>
+
+Our Friendship 🫂❤️
+
+</h2>
+
+
+<p>
+
+Tap each card 👇
+
+</p>
+
+
+<div class="cards">
+
+
+<div
+    class="card"
+    onclick="toggleCard(this)">
+
+<h3>
+
+😂 Crazy Moments
+
+</h3>
+
+<p>
+
+Somehow our normal conversations always turn into
+something completely stupid. 😂💀
+
+</p>
+
+</div>
+
+
+
+<div
+    class="card"
+    onclick="toggleCard(this)">
+
+<h3>
+
+🗣️ Endless Talks
+
+</h3>
+
+<p>
+
+One small topic somehow becomes a conversation about
+everything. And somehow we never run out of things to say. 😂❤️
+
+</p>
+
+</div>
+
+
+
+<div
+    class="card"
+    onclick="toggleCard(this)">
+
+<h3>
+
+🤝 Always There
+
+</h3>
+
+<p>
+
+You don't always need to say much. Sometimes simply
+knowing you're there means a lot. 🫂❤️
+
+</p>
+
+</div>
+
+
+
+<div
+    class="card"
+    onclick="toggleCard(this)">
+
+<h3>
+
+💀 Stupid Decisions
+
+</h3>
+
+<p>
+
+Some memories make absolutely no sense… but they're
+still some of the best ones. 😂😘
+
+</p>
+
+</div>
+
+
+</div>
+
+
+
+<!-- MEMORY -->
+
+<div class="memory-box">
+
+
+<h3>
+
+📸 One Day We'll Have A Thousand Memories
+
+</h3>
+
+
+<p>
+
+You can add your favorite photo here later ❤️
+
+</p>
+
+
+<div class="photo-placeholder">
+
+
+<span>
+
+📷 YOUR PHOTO HERE
+
+</span>
+
+
+</div>
+
+
+</div>
+
+
+
+<button
+    onclick="showTimeline()">
+
+OUR STORY →
+
+</button>
+
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     TIMELINE
+===================================================== -->
+
+<section
+    id="timelineSection"
+    class="hidden">
+
+<div class="container">
+
+
+<h2>
+
+Our Little Story ✨
+
+</h2>
+
+
+<div class="timeline">
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot">
+</div>
+
+<h3>
+
+🌱 The Beginning
+
+</h3>
+
+<p>
+
+Where our friendship started.
+
+</p>
+
+</div>
+
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot">
+</div>
+
+<h3>
+
+😂 Random Memories
+
+</h3>
+
+<p>
+
+All those little moments that somehow became unforgettable.
+
+</p>
+
+</div>
+
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot">
+</div>
+
+<h3>
+
+🤝 The Tough Days
+
+</h3>
+
+<p>
+
+Because real friendship isn't only about the good days.
+
+</p>
+
+</div>
+
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot">
+</div>
+
+<h3>
+
+❤️ The Best Memories
+
+</h3>
+
+<p>
+
+Memories we may never want to forget.
+
+</p>
+
+</div>
+
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot">
+</div>
+
+<h3>
+
+✨ Today
+
+</h3>
+
+<p>
+
+And somehow, we're still here creating more memories.
+
+</p>
+
+</div>
+
+
+</div>
+
+
+<button
+    onclick="showGift()">
+
+ONE LAST THING →
+
+</button>
+
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     GIFT
+===================================================== -->
+
+<section
+    id="giftSection"
+    class="hidden">
+
+<div
+    class="container gift-area">
+
+
+<h2>
+
+Okay… enough memories. 😌❤️
+
+</h2>
+
+
+<p>
+
+I kept one last thing for you.
+
+</p>
+
+
+<div
+    class="gift"
+    onclick="openGift()">
+
+🎁
+
+</div>
+
+
+<p>
+
+Tap the gift 👆
+
+</p>
+
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FINAL MESSAGE
+===================================================== -->
+
+<section
+    id="finalSection"
+    class="hidden">
+
+<div class="container final-message">
+
+
+<h1 class="highlight">
+
+Happy Friendship Day, Bestie! 🫂❤️😘
+
+</h1>
+
+
+<p>
+
+I don't know what the future looks like, or how much life
+will change as we grow, but I hope we never forget the little
+moments that made this friendship so special. ✨
+
+</p>
+
+
+<p>
+
+Thank you for every laugh 😂, every random conversation 🗣️,
+every stupid joke 🤣, every crazy moment 🤪, and for being
+there through the good days and the difficult ones. 🫂❤️
+
+</p>
+
+
+<p>
+
+Some people enter our lives for a short time.
+Some become memories.
+But a very few become a part of our story. ❤️
+
+</p>
+
+
+<h2 class="highlight">
+
+And you're definitely one of those people. 🫂💖😘
+
+</h2>
+
+
+<p>
+
+No matter how much things change, I hope we always remember
+the version of us that laughed at the most random things,
+talked about absolutely nothing, and somehow still had the
+best time. 😂❤️
+
+</p>
+
+
+<p>
+
+Friendship isn't about talking every second or being together
+every day. It's about knowing that even after days, months,
+or years, the bond still feels familiar. 🤝✨
+
+</p>
+
+
+<p>
+
+So here's to all the memories we've already made,
+all the crazy moments still waiting for us,
+and all the laughs that haven't happened yet. 😂❤️
+
+</p>
+
+
+<h2 class="highlight">
+
+Some friendships are temporary...<br>
+
+but some become a beautiful part of your life. ♾️❤️
+
+</h2>
+
+
+<p>
+
+And if I had to choose one friendship to keep as a beautiful
+memory forever, I'd be really happy that it was ours. 🫂❤️
+
+</p>
+
+
+<h1 class="highlight">
+
+You're not just my bestie...<br>
+
+You're one of my favorite memories in the making. 💖✨
+
+</h1>
+
+
+<p
+    style="
+        font-size:1.4rem;
+    ">
+
+Happy Friendship Day! ❤️🫂😘💋✨
+
+</p>
+
+
+<button
+    onclick="dontPress()">
+
+DON'T PRESS THIS 😈
+
+</button>
+
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FINAL CELEBRATION
+===================================================== -->
+
+<div
+    id="celebration"
+    class="hidden">
+
+
+<div class="celebration-content">
+
+
+<h1>
+
+BESTIES FOREVER? 🤝❤️
+
+</h1>
+
+
+<p
+    style="
+        margin-top:25px;
+        font-size:1.2rem;
+    ">
+
+Obviously. No refunds. 😂❤️
+
+</p>
+
+
+<button
+    onclick="location.reload()">
+
+REPLAY SURPRISE 🔄
+
+</button>
+
+
+</div>
+
+</div>
+
+
+
+<script>
+
+
+/* =====================================================
+   CREATE STARS
+===================================================== */
+
+const starsContainer =
+document.getElementById("stars");
+
+
+for(let i = 0; i < 140; i++) {
+
+    const star =
+    document.createElement("div");
+
+    star.className = "star";
+
+    star.style.left =
+    Math.random() * 100 + "%";
+
+    star.style.top =
+    Math.random() * 100 + "%";
+
+    star.style.animationDelay =
+    Math.random() * 3 + "s";
+
+    starsContainer.appendChild(star);
+
+}
+
+
+
+/* =====================================================
+   TYPEWRITER
+===================================================== */
+
+const introMessages = [
+
+    "I could have simply wished you Happy Friendship Day... ❤️",
+
+    "...but you're not someone I wanted to send an ordinary message to. 😘",
+
+    "So I made this little surprise just for you. 🫂❤️✨"
+
+];
+
+
+let messageIndex = 0;
+
+let characterIndex = 0;
+
+
+const introText =
+document.getElementById("introText");
+
+
+function typeMessage() {
+
+
+    if(messageIndex >= introMessages.length)
+        return;
+
+
+    const message =
+    introMessages[messageIndex];
+
+
+    if(characterIndex < message.length) {
+
+
+        introText.textContent +=
+        message[characterIndex];
+
+
+        characterIndex++;
+
+
+        setTimeout(
+            typeMessage,
+            35
+        );
+
+
+    }
+
+    else {
+
+
+        setTimeout(() => {
+
+
+            introText.textContent = "";
+
+            characterIndex = 0;
+
+            messageIndex++;
+
+            typeMessage();
+
+
+        },1300);
+
+    }
+
+}
+
+
+typeMessage();
+
+
+
+/* =====================================================
+   HIDE ALL
+===================================================== */
+
+function hideAll() {
+
+
+    document
+    .querySelectorAll("section")
+    .forEach(section => {
+
+        section.classList.add("hidden");
+
+    });
+
+}
+
+
+
+/* =====================================================
+   START
+===================================================== */
+
+function startSurprise() {
+
+
+    hideAll();
+
+
+    document
+    .getElementById("scanner")
+    .classList.remove("hidden");
+
+
+    runScanner();
+
+}
+
+
+
+/* =====================================================
+   SCANNER
+===================================================== */
+
+function runScanner() {
+
+
+    const messages = [
+
+        "Collecting memories... ❤️",
+
+        "Checking crazy moments... 😂",
+
+        "Measuring trust... 🤝",
+
+        "Calculating bestie level... 💖"
+
+    ];
+
+
+    let i = 0;
+
+
+    const scanText =
+    document.getElementById("scanText");
+
+
+    const interval =
+    setInterval(() => {
+
+
+        scanText.textContent =
+        messages[i];
+
+
+        i++;
+
+
+        if(i >= messages.length) {
+
+
+            clearInterval(interval);
+
+
+            setTimeout(() => {
+
+
+                document.getElementById(
+                    "levelResult"
+                ).innerHTML = `
+
+                <div class="level">
+
+                    BESTIE LEVEL:<br>
+
+                    IMPOSSIBLE TO MEASURE ♾️❤️
+
+                </div>
+
+                <p>
+
+                    Yep… I already knew the result. 😂😘
+
+                </p>
+
+                `;
+
+
+                confetti();
+
+
+                document
+                .getElementById(
+                    "continueScanner"
+                )
+                .classList.remove("hidden");
+
+
+            },1000);
+
+        }
+
+
+    },1000);
+
+}
+
+
+
+/* =====================================================
+   THOUGHTS
+===================================================== */
+
+function showThoughts() {
+
+
+    hideAll();
+
+
+    const section =
+    document.getElementById("thoughts");
+
+
+    section.classList.remove("hidden");
+
+
+    setTimeout(() => {
+
+
+        document
+        .querySelectorAll(".thought")
+        .forEach((thought,index) => {
+
+
+            setTimeout(() => {
+
+
+                thought.classList.add("show");
+
+
+            },index * 800);
+
+
+        });
+
+
+    },200);
+
+}
+
+
+
+/* =====================================================
+   CARDS
+===================================================== */
+
+function showCards() {
+
+
+    hideAll();
+
+
+    document
+    .getElementById("cardsSection")
+    .classList.remove("hidden");
+
+
+    window.scrollTo({
+
+        top: 0,
+
+        behavior: "smooth"
+
+    });
+
+}
+
+
+
+function toggleCard(card) {
+
+    card.classList.toggle("active");
+
+}
+
+
+
+/* =====================================================
+   TIMELINE
+===================================================== */
+
+function showTimeline() {
+
+
+    hideAll();
+
+
+    document
+    .getElementById("timelineSection")
+    .classList.remove("hidden");
+
+
+    window.scrollTo({
+
+        top: 0,
+
+        behavior: "smooth"
+
+    });
+
+}
+
+
+
+/* =====================================================
+   GIFT
+===================================================== */
+
+function showGift() {
+
+
+    hideAll();
+
+
+    document
+    .getElementById("giftSection")
+    .classList.remove("hidden");
+
+
+    window.scrollTo({
+
+        top: 0,
+
+        behavior: "smooth"
+
+    });
+
+}
+
+
+
+function openGift() {
+
+
+    confetti();
+
+    hearts();
+
+    fireworks();
+
+
+    setTimeout(() => {
+
+        confetti();
+
+        hearts();
+
+    },700);
+
+
+    setTimeout(() => {
+
+
+        hideAll();
+
+
+        document
+        .getElementById("finalSection")
+        .classList.remove("hidden");
+
+
+        window.scrollTo({
+
+            top: 0,
+
+            behavior: "smooth"
+
+        });
+
+
+    },1600);
+
+}
+
+
+
+/* =====================================================
+   FLOATING HEARTS
+===================================================== */
+
+function hearts() {
+
+
+    for(let i = 0; i < 35; i++) {
+
+
+        setTimeout(() => {
+
+
+            const heart =
+            document.createElement("div");
+
+
+            heart.className =
+            "heart";
+
+
+            heart.textContent =
+
+            [
+
+                "❤️",
+                "💖",
+                "💕",
+                "💗",
+                "✨",
+                "💜",
+                "😘",
+                "💋",
+                "🫂"
+
+            ]
+
+            [
+                Math.floor(
+                    Math.random() * 9
+                )
+            ];
+
+
+            heart.style.left =
+            Math.random() * 100 + "vw";
+
+
+            heart.style.fontSize =
+            (15 + Math.random() * 25) + "px";
+
+
+            document.body.appendChild(
+                heart
+            );
+
+
+            setTimeout(() => {
+
+                heart.remove();
+
+            },5000);
+
+
+        },i * 70);
+
+    }
+
+}
+
+
+
+/* =====================================================
+   CONFETTI
+===================================================== */
+
+function confetti() {
+
+
+    for(let i = 0; i < 140; i++) {
+
+
+        setTimeout(() => {
+
+
+            const piece =
+            document.createElement("div");
+
+
+            piece.className =
+            "confetti";
+
+
+            piece.style.left =
+            Math.random() * 100 + "vw";
+
+
+            piece.style.background =
+            `hsl(
+                ${Math.random() * 360},
+                90%,
+                65%
+            )`;
+
+
+            piece.style.animationDuration =
+            (2 + Math.random() * 2) + "s";
+
+
+            document.body.appendChild(
+                piece
+            );
+
+
+            setTimeout(() => {
+
+                piece.remove();
+
+            },4000);
+
+
+        },i * 10);
+
+    }
+
+}
+
+
+
+/* =====================================================
+   FIREWORKS
+===================================================== */
+
+function fireworks() {
+
+
+    const colors = [
+
+        "#ff4db8",
+        "#9d5cff",
+        "#5cbcff",
+        "#ffffff",
+        "#ffd45c"
+
+    ];
+
+
+    for(let burst = 0; burst < 8; burst++) {
+
+
+        setTimeout(() => {
+
+
+            const centerX =
+            15 + Math.random() * 70;
+
+
+            const centerY =
+            15 + Math.random() * 50;
+
+
+            for(let i = 0; i < 35; i++) {
+
+
+                const particle =
+                document.createElement("div");
+
+
+                particle.className =
+                "firework";
+
+
+                particle.style.left =
+                centerX + "vw";
+
+
+                particle.style.top =
+                centerY + "vh";
+
+
+                particle.style.background =
+                colors[
+                    Math.floor(
+                        Math.random() *
+                        colors.length
+                    )
+                ];
+
+
+                const angle =
+                Math.random() *
+                Math.PI * 2;
+
+
+                const distance =
+                50 +
+                Math.random() * 180;
+
+
+                const x =
+                Math.cos(angle) *
+                distance;
+
+
+                const y =
+                Math.sin(angle) *
+                distance;
+
+
+                particle.style.setProperty(
+                    "--x",
+                    x + "px"
+                );
+
+
+                particle.style.setProperty(
+                    "--y",
+                    y + "px"
+                );
+
+
+                document.body.appendChild(
+                    particle
+                );
+
+
+                setTimeout(() => {
+
+                    particle.remove();
+
+                },1200);
+
+            }
+
+
+        },burst * 350);
+
+    }
+
+}
+
+
+
+/* =====================================================
+   CLICK SPARKS
+===================================================== */
+
+function createSpark(x,y) {
+
+
+    const spark =
+    document.createElement("div");
+
+
+    spark.className =
+    "click-spark";
+
+
+    spark.textContent =
+
+    [
+
+        "✨",
+        "💖",
+        "⭐",
+        "💕",
+        "😘",
+        "💋"
+
+    ]
+
+    [
+        Math.floor(
+            Math.random() * 6
+        )
+    ];
+
+
+    spark.style.left =
+    x + "px";
+
+
+    spark.style.top =
+    y + "px";
+
+
+    document.body.appendChild(
+        spark
+    );
+
+
+    setTimeout(() => {
+
+        spark.remove();
+
+    },800);
+
+}
+
+
+
+document.addEventListener(
+    "click",
+    function(event) {
+
+        createSpark(
+            event.clientX,
+            event.clientY
+        );
+
+    }
+);
+
+
+
+/* =====================================================
+   SHOOTING STARS
+===================================================== */
+
+function shootingStar() {
+
+
+    const star =
+    document.createElement("div");
+
+
+    star.className =
+    "shooting-star";
+
+
+    star.style.right =
+    Math.random() * 20 + "vw";
+
+
+    star.style.top =
+    Math.random() * 35 + "vh";
+
+
+    document.body.appendChild(
+        star
+    );
+
+
+    setTimeout(() => {
+
+        star.remove();
+
+    },1600);
+
+}
+
+
+setInterval(() => {
+
+
+    if(Math.random() > .25) {
+
+        shootingStar();
+
+    }
+
+
+},4500);
+
+
+
+/* =====================================================
+   SECRET BUTTON
+===================================================== */
+
+function dontPress() {
+
+
+    alert(
+
+        "BROOO 😭😂\n\n" +
+
+        "I LITERALLY TOLD YOU NOT TO PRESS IT!\n\n" +
+
+        "Fine... you win. One FINAL surprise. ❤️😘"
+
+    );
+
+
+    setTimeout(() => {
+
+
+        const finalButton =
+        document.createElement("button");
+
+
+        finalButton.textContent =
+        "ONE LAST TIME →";
+
+
+        finalButton.style.position =
+        "fixed";
+
+
+        finalButton.style.bottom =
+        "30px";
+
+
+        finalButton.style.left =
+        "50%";
+
+
+        finalButton.style.transform =
+        "translateX(-50%)";
+
+
+        finalButton.style.zIndex =
+        "900";
+
+
+        finalButton.onclick =
+        finalCelebration;
+
+
+        document.body.appendChild(
+            finalButton
+        );
+
+
+    },500);
+
+}
+
+
+
+/* =====================================================
+   FINAL CELEBRATION
+===================================================== */
+
+function finalCelebration() {
+
+
+    confetti();
+
+    hearts();
+
+    fireworks();
+
+
+    document
+    .getElementById("celebration")
+    .classList.remove("hidden");
+
+
+    setTimeout(() => {
+
+
+        confetti();
+
+        hearts();
+
+        fireworks();
+
+
+    },1000);
+
+}
+
+
+
+/* =====================================================
+   START HEART EFFECT
+===================================================== */
+
+setTimeout(() => {
+
+    hearts();
+
+},1500);
+
+
+</script>
+
+</body>
+</html>
